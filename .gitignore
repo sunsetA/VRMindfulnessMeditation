@@ -1,0 +1,9 @@
+/.vs
+Library
+obj
+UserSettings
+*.vsidx
+*.log
+/Library/
+/UserSettings/
+/Temp/
