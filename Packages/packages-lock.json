@@ -61,8 +61,8 @@
       "url": "https://packages.unity.cn"
     },
     "com.unity.inputsystem": {
-      "version": "1.5.0",
-      "depth": 1,
+      "version": "1.5.1",
+      "depth": 0,
       "source": "registry",
       "dependencies": {
         "com.unity.modules.uielements": "1.0.0"
@@ -75,6 +75,14 @@
       "source": "registry",
       "dependencies": {},
       "url": "https://packages.unity.cn"
+    },
+    "com.unity.pico.livepreview": {
+      "version": "file:E:/BasePicoEnv/PICO Unity Live Preview Plugin (Experiment)",
+      "depth": 0,
+      "source": "local",
+      "dependencies": {
+        "com.unity.xr.management": "4.0.0"
+      }
     },
     "com.unity.settings-manager": {
       "version": "1.0.3",
@@ -199,6 +207,26 @@
         "com.unity.subsystemregistration": "1.0.6"
       },
       "url": "https://packages.unity.cn"
+    },
+    "com.unity.xr.openxr": {
+      "version": "1.6.0",
+      "depth": 0,
+      "source": "registry",
+      "dependencies": {
+        "com.unity.xr.management": "4.0.1",
+        "com.unity.xr.legacyinputhelpers": "2.1.2",
+        "com.unity.inputsystem": "1.4.4"
+      },
+      "url": "https://packages.unity.cn"
+    },
+    "com.unity.xr.picoxr": {
+      "version": "file:E:/BasePicoEnv/SDK",
+      "depth": 0,
+      "source": "local",
+      "dependencies": {
+        "com.unity.xr.management": "4.0.0",
+        "com.unity.xr.interaction.toolkit": "2.0.0"
+      }
     },
     "com.unity.modules.ai": {
       "version": "1.0.0",
